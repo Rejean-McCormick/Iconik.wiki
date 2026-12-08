@@ -1,5 +1,9 @@
 # Operations and Troubleshooting
 
+## Snapshot verification — 2026-12-08
+
+`python -m unittest discover -s tests -v` passed both supplied core tests in an isolated Linux copy; `node --check web/app.js` passed. No provider was invoked, and no receiving Konstellation checkout or private catalog was tested. The fixtures check only the documented local core behavior.
+
 ## Back up and update
 
 Close the application before copying data. Back up the entire `workspace/` directory, specialized Ekole data and reference images, and any approved export required for downstream use. Keep credentials out of Git. The repository ignores `workspace/`, `.env`, Python caches and compiled Python files; do not rely on ignore rules to protect all other local data or exports.

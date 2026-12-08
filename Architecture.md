@@ -1,5 +1,22 @@
 # Architecture
 
+## Reviewed visual assets and consumer activation
+
+A concept catalog establishes the design context, not publication rights. The local core stores prompts, imported/generated variants and review state; the connector exports the selected approved asset. The v0.2 symbol export is shared by Konstellation Light and Full. The receiving application applies it explicitly in its local scope; an approved image is not an approved semantic assertion or universal publication permission.
+
+Separate the source project, normalized version, review decision, export and consumer activation. A provider failure does not confer approval on another variant. Core and loopback routes are separate from the compatibility catalog. See [Approved Symbol Exports](Approved-Symbol-Exports) and [Konstellation Integration](Konstellation-Integration).
+
+### Snapshot code landmarks (static review)
+
+- `iconik/core.py` — `ident`, `write_json`, `read_json`, `sha`
+- `iconik/server.py` — `batch`, `Handler`, `main`
+- `iconik/connectors.py` — `GenericConnector`, `KonstellationConnector`, `EncykConnector`, `export_project`
+- `connecteurs/konstellation/appliquer.py`
+- `connecteurs/konstellation-complet/appliquer.py`
+- `tests/test_core.py` — `Core`
+
+Owner documentation: `README.md`, `connecteurs/konstellation-complet/README.md`. Test files are present in the snapshot; their execution was not repeated for this wiki review.
+
 Iconik v0.2 uses a Python local server and a browser interface built with plain HTML, CSS and JavaScript. There is no required database service or frontend build step for the core application.
 
 ```mermaid

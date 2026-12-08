@@ -1,5 +1,7 @@
 # Integrations
 
+> **December 7, 2026 update:** Iconik v0.2 shares a single approved symbol export between Konstellation Light and Full; activation is local and explicitly scoped. See [Approved Symbol Exports](Approved-Symbol-Exports). Dated evidence below retains its original scope.
+
 Iconik operates at the visual presentation and asset-production boundary of the kOA Digital Ecosystem. Its outputs are derived and non-authoritative. The application can work without a receiving system; integration is an explicit downstream step.
 
 | Target | Supported scope | Status |

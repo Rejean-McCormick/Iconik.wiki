@@ -1,5 +1,7 @@
 # Konstellation Integration
 
+> **December 7, 2026 update:** Iconik v0.2 shares a single approved symbol export between Konstellation Light and Full; activation is local and explicitly scoped. See [Approved Symbol Exports](Approved-Symbol-Exports). Dated evidence below retains its original scope.
+
 Light and Full share the same Iconik project (`konstellation-light`) and approved export. The supplied catalog has 126 entries. Symbols are presentation sidecars, not Kristal graph assertions or modifications to canonical sources.
 
 ## Prepare the shared export

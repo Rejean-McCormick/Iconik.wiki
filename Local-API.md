@@ -1,6 +1,6 @@
 # Local API
 
-This is an implementation reference for v0.2, not a stable public API commitment. The browser obtains the current random-port loopback URL from the launcher. Requests are JSON except static assets, images and ZIP downloads.
+This is an implementation reference for v0.2, not a stable public API commitment. The server binds `127.0.0.1` with port `0` (OS-selected port), prints the URL and opens the browser. Read routes do not require the mutation session header; `/api/init` returns the in-process session token. This is a local trust boundary, not authentication for a shared host. Requests are JSON except static assets, images and ZIP downloads.
 
 ## Read routes
 
@@ -30,6 +30,6 @@ Use `Content-Type: application/json` and `X-Iconik-Session: <session>` from `/ap
 | `/api/export` | `p` | Build current approved archive. |
 | `/api/legacy` | `{}` | Open the specialized Ekole application. |
 
-The token field may be omitted if `REPLICATE_API_TOKEN` is set. Generation returns after starting a worker; poll `/api/status` for completion and then reload the inventory. A successful start does not mean that all images were generated.
+The token field may be omitted if `REPLICATE_API_TOKEN` is set. Generation returns after starting a worker; poll `/api/status` for completion and then reload the inventory. A successful start does not mean that all images were generated. The handler accepts only a known engine, a token and 1–126 unique existing task IDs; it rejects a second active batch under a lock. Stop is cooperative between tasks, not an immediate cancellation guarantee for an in-flight provider call. The legacy route starts the separate Ékole atelier and refuses a second simultaneous legacy process.
 
 Errors generally return a JSON `error` message and HTTP 400; unauthorized mutations return 403 and unknown routes 404. Do not use these local routes as a remote service, assume they are versioned public contracts, or publish session tokens.

@@ -46,3 +46,33 @@ py -3 -m pip install 'rembg[cpu]'
 Enable the checkbox before import or generation. The first invocation may download model files. Inspect fine details and edges before approval.
 
 Next: [Review and Export](Review-and-Export).
+
+## Référence propriétaire — snapshot du 7 décembre 2026
+
+Optional Ékole-compatible engine comparison; not a native Iconik provider list.
+
+### Deux collections, sans écrasement
+
+Les anciennes images Cloudflare restent où elles étaient :
+
+```text
+Atelier-Images/donnees/<profil>/lots/<theme>/<branche>/<cours>/<slot>.webp
+```
+
+Chaque nouveau moteur possède son propre sous-dossier, par exemple :
+
+```text
+Atelier-Images/donnees/<profil>/collections/artistique-polyvalent/lots/...
+Atelier-Images/donnees/<profil>/collections/artistique-haute-qualite/lots/...
+Atelier-Images/donnees/<profil>/collections/replicate-klein-4b/lots/...
+Atelier-Images/donnees/<profil>/collections/replicate-pro/lots/...
+Atelier-Images/donnees/<profil>/collections/cf-klein-9b/lots/...
+```
+
+Même scène + autre moteur : **nouveau fichier distinct**. Un fichier déjà produit par le même moteur est ignoré au prochain lot, sauf si tu coches volontairement l'option de remplacement après modification du prompt. 
+
+Dans **Voir les images** les cases **Cloudflare**, **FLUX local / ComfyUI**, **Replicate** et **BFL** permettent d'afficher les collections séparément ou ensemble. Les variantes de la même scène apparaissent l'une à côté de l'autre quand la largeur le permet.
+
+Si une image est intégrée dans Ékole via la fonction d'intégration existante (actuellement prise en charge pour le catalogue Québec), les autres variantes affichent **Cette scène possède déjà une autre variante intégrée dans Ékole**. Les validations restent spécifiques à la variante ; l'original reste intact lorsqu'on intègre une alternative.
+
+Source du dépôt : `compat/ekole/INSTALLATION_MOTEURS_ET_COMPARAISON.md` (extrait documentaire ; les résultats de test mentionnés sont ceux de la source, non réexécutés pour cette mise à jour).

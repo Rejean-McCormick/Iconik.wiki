@@ -17,3 +17,7 @@
 - [Operations and Troubleshooting](Operations-and-Troubleshooting)
 
 [Source repository](https://github.com/Rejean-McCormick/Iconik) · [Issues](https://github.com/Rejean-McCormick/Iconik/issues)
+
+**December 2026 updates**
+
+- [Approved Symbol Exports](Approved-Symbol-Exports)

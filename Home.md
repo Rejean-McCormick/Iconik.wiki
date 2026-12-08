@@ -1,5 +1,9 @@
 # Iconik — Universal Visual Asset Studio
 
+> **December 7, 2026 snapshot update.** Iconik v0.2 shares a single approved symbol export between Konstellation Light and Full; activation is local and explicitly scoped.
+
+- [Approved Symbol Exports](Approved-Symbol-Exports)
+
 Iconik is an independent, local-first application for producing and reviewing visual assets from concept catalogs. It brings art direction, editable compositions, image import, optional AI generation, version selection, human approval and connector-based export into one workspace.
 
 **Documentation baseline:** Iconik v0.2. [Source repository](https://github.com/Rejean-McCormick/Iconik).
