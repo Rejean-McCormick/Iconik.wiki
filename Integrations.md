@@ -1,5 +1,9 @@
 # Integrations
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The standalone web header and the compatibility image-workshop chooser/sidebar link to the local launcher in a separate tab with noopener/noreferrer and an accessible label. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 > **December 7, 2026 update:** Iconik v0.2 shares a single approved symbol export between Konstellation Light and Full; activation is local and explicitly scoped. See [Approved Symbol Exports](Approved-Symbol-Exports). Dated evidence below retains its original scope.
 
 Iconik operates at the visual presentation and asset-production boundary of the kOA Digital Ecosystem. Its outputs are derived and non-authoritative. The application can work without a receiving system; integration is an explicit downstream step.

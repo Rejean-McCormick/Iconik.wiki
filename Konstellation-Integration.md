@@ -1,5 +1,9 @@
 # Konstellation Integration
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The local link is a navigation affordance, not evidence of identity federation, a deployed launcher, a route authorization or shared session. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 > **December 7, 2026 update:** Iconik v0.2 shares a single approved symbol export between Konstellation Light and Full; activation is local and explicitly scoped. See [Approved Symbol Exports](Approved-Symbol-Exports). Dated evidence below retains its original scope.
 
 Light and Full share the same Iconik project (`konstellation-light`) and approved export. The supplied catalog has 126 entries. Symbols are presentation sidecars, not Kristal graph assertions or modifications to canonical sources.

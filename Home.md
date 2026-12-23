@@ -1,5 +1,11 @@
 # Iconik — Universal Visual Asset Studio
 
+<!-- koa-wiki-source-review-20261223:begin -->
+> **Source review — 23 December 2026.** The current standalone and Ekole compatibility web surfaces expose an explicit local Wormhole navigation link; export/approval authority is unchanged.
+>
+> **Version/scope: ** v0.2 (local visual asset studio). See [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23) for sources, limitations and dated evidence.
+<!-- koa-wiki-source-review-20261223:end -->
+
 > **December 7, 2026 snapshot update.** Iconik v0.2 shares a single approved symbol export between Konstellation Light and Full; activation is local and explicitly scoped.
 
 - [Approved Symbol Exports](Approved-Symbol-Exports)
